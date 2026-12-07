@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "automd": "^0.4.3",
     "changelogen": "^0.6.2",
     "typescript": "^6.0.3",
