@@ -29,7 +29,7 @@
     "audit": "pnpm audit --audit-level=low"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "5.1.2",
     "automd": "^0.4.3",
     "changelogen": "^0.6.2",
