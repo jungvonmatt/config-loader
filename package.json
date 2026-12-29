@@ -41,7 +41,7 @@
   "packageManager": "pnpm@10.34.7",
   "dependencies": {
     "@dotenvx/dotenvx": "^1.75.1",
-    "c12": "4.0.0-rc.4",
+    "c12": "4.0.0-rc.5",
     "defu": "^6.1.7",
     "destr": "^2.0.5",
     "enquirer": "^2.4.1",
